@@ -1,0 +1,45 @@
+<html>
+<head> 
+	<title> Gallery </title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header> 
+<div class="navbar">
+
+<img src="logo.png" class="logo">
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="guides.html">Guides</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</div>
+
+</header>
+
+<div class="container gallery">
+
+<h2>Travel Gallery</h2>
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Mountains%2C_Manali%2C_Himachal_Pradesh.jpg/250px-Mountains%2C_Manali%2C_Himachal_Pradesh.jpg">
+<img src="https://travellingbee.in/wp-content/uploads/2025/05/Beas-Kund-Trek-2N3D.webp">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn_P4tDvjGw5TpT60aXtQ14n5c9iptP2i8Cw&s">
+<img src="https://saishishirtours.in/wp-content/uploads/2022/12/singapore.webp">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfjMjp_LbW7c4hNmyn0_un8oTp8a0A_YjbUQ&s">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfKAH-vZgvmyaa01nLuuGtzNWTd2zh5ZDEag&s">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMmrP7RGLIDZqW-V9KNH_ZxEG7wmhtlutP4A&s">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c7/Burj_Khalifa_2021.jpg/250px-Burj_Khalifa_2021.jpg">
+
+</div>
+
+</body>
+</html>

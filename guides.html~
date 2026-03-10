@@ -1,0 +1,123 @@
+<html>
+
+<head>
+
+<title> Travel Guides </title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+<img src="logo.png" class="logo">
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="guides.html">Guides</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<h2>Travel Guides</h2>
+
+<div class="guide">
+<h3> Budget Travel Tips </h3>
+<p> Book tickets early and compare deals </p>
+<p> Travel during off-season </p>
+<p> Use public transport instead of taxis </p>
+<p> Stay in budget hotels or hostels </p>
+</div>
+
+<div class="guide">
+<h3> Packing Guide </h3>
+<p> Travel documents (passport, tickets) </p>
+<p> Comfortable clothes </p>
+<p> Medicines and first aid kit </p>
+<p> Power bank and chargers </p>
+<p> Travel size toiletries </p>
+</div>
+
+<div class="guide">
+<h3> Safety Travel Tips </h3>
+<p> Keep copies of important documents </p>
+<p> Avoid carrying too much cash </p>
+<p> Use registered taxis or transport </p>
+<p> Share Location with family or friends </p>
+</div>
+
+<div class="guide">
+<h3> Solo Travel Tips </h3>
+<p> Research destinations before traveling </p>
+<p> Stay in safe areas </p>
+<p> Join local tours or groups </p> 
+<p> Keep emergency contacts saved </p> 
+</div>
+
+<div class="guide">
+<h3> Women Travel Safety Tips </h3>
+<p> Choose well-reviewed hotels </p>
+<p> Avoid isolated areas at night </p>
+<p> Keep emergency numbers saved </p> 
+<p> Inform family about travel plans </p> 
+</div>
+
+
+<div class="guide">
+<h3> Best Time to Travel Tips </h3>
+<p> Summer destinations </p>
+<p> Winter destinations </p>
+<p> Monsoon travel tips </p> 
+<p> Festival season travel </p> 
+</div>
+
+<div class="guide">
+<h3> Local Food Guide </h3>
+<p> Famous dishes of the destination </p>
+<p> Best street food areas </p>
+<p> Popular local restaurants </p> 
+<p> Traditional desserts to try </p> 
+</div>
+
+<div class="guide">
+<h3> Transporation Tips </h3>
+<p> Metro and bus services </p>
+<p> Taxi and ride-sharing apps </p>
+<p> Renting bikes or cars </p> 
+<p> Airport transport options </p> 
+</div>
+
+<div class="guide">
+<h3> Cultural Protocol Tips </h3>
+<p>  </p>
+<p>  </p>
+<p>  </p> 
+<p>  </p> 
+</div>
+
+<div class="guide">
+<h3> Adventure Travel Tips </h3>
+<p>  </p>
+<p>  </p>
+<p>  </p> 
+<p>  </p> 
+</div>
+
+</div>
+
+</body>
+
+</html>

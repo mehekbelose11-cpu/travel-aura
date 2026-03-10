@@ -1,0 +1,260 @@
+<html>
+<head>
+<title>Travel Packages</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+<img src="logo.png" class="logo">
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="guides.html">Guides</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</div>
+</header>
+
+
+<div class="container">
+
+<h2>Bali Adventure Package</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTtq58ZMuuwirx7Ff-qZz-ofweymLE8eGPNrvFCdBCbIGiTKI5meWWJupWW9yva--3M3eFxhffNOE2-PDremHy4p0E&s=19" width="400">
+
+<h3>5 Days 4 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival</li>
+<li>Day 2 : Beach Tour</li>
+<li>Day 3 : Temple Visit</li>
+<li>Day 4 : Adventure Sports</li>
+<li>Day 5 : Departure</li>
+</ul>
+
+<h3>Price : ₹35,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+<div class="container">
+
+<h2>Goa Beach Holiday Package</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVFzT98NqLMC2BF9Vr6X2nCus52nQ7bZ0Ybg&s" width="400">
+
+<h3>4 Days 3 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival and hotel check-in</li>
+<li>Day 2 : North Goa beach tour</li>
+<li>Day 3 : Water sports and cruise</li>
+<li>Day 4 : Departure</li>
+</ul>
+
+<h3>Price : ₹18,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+
+<div class="container">
+
+<h2>Manali Adventure Package</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR3KXQM9jumObFgdcyHKs2KOADAQk8VZBcjhJSXJcFVMra8Mfy1OlJfL6WZZB4Cc6CLrb4F_5fM3y88zYKUKv-BycU&s=19" width="400">
+
+<h3>6 Days 5 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival in Manali</li>
+<li>Day 2 : Solang Valley</li>
+<li>Day 3 : Rohtang Pass</li>
+<li>Day 4 : Trekking and camping</li>
+<li>Day 5 : Local sightseeing</li>
+<li>Day 6 : Departure</li>
+</ul>
+
+<h3>Price : ₹22,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+
+<div class="container">
+
+<h2>Singapore City Tour</h2>
+
+<img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo8cV9vvWuT9R_Av_UYJx4ST2jK5rT0RNWWkHEN3s7DtMht1i7GfpPBc34YdJRpteQLV5PTAP8du3Yx3kQRzTp9w7n_dkrwbI37dDJfW17hsrdIWn6KPoIGXO_JHt_3lfyYGSEl=w675-h390-n-k-no" width="400">
+
+<h3>5 Days 4 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival and Night Safari</li>
+<li>Day 2 : Universal Studios</li>
+<li>Day 3 : Sentosa Island</li>
+<li>Day 4 : Marina Bay and shopping</li>
+<li>Day 5 : Departure</li>
+</ul>
+
+<h3>Price : ₹75,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+
+<div class="container">
+
+<h2>Jaipur Royal Heritage Tour</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQsnm9Ag0G3NysEmOo3LVcSvEZevgR6n1SuYkwca2TEu_oKDot595ucJRGXMrX-yAid13kLfctsKdZthRjReq_xHr4&s=19" width="400">
+
+<h3>3 Days 2 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival and City Palace</li>
+<li>Day 2 : Amer Fort and Hawa Mahal</li>
+<li>Day 3 : Local markets and departure</li>
+</ul>
+
+<h3>Price : ₹12,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+
+<div class="container">
+
+<h2>Maldives Luxury Vacation</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRMs9tIkYatIN9qNUowmUF2cMGLBkAVflhLWFaNmBjXb6IHGlDJO6yE8G0viqb-xuyKyhN3B-J1hW0eNM4MC8IOkcw&s=19" width="400">
+
+<h3>4 Days 3 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival at resort</li>
+<li>Day 2 : Snorkeling and beach activities</li>
+<li>Day 3 : Water villa stay and cruise</li>
+<li>Day 4 : Departure</li>
+</ul>
+
+<h3>Price : ₹95,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+
+<div class="container">
+
+<h2>Lonavala Weekend Trip</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQnGnYz6Wx9cHTcn_jHq6FECmdejB3K8t0N5M6IwVqjhtq9eZjtav8GyBTgjtUfyVfVm5UcMQ1bsZjU_mmlZ68ibPo&s=19" width="400">
+
+<h3>2 Days 1 Night</h3>
+
+<ul>
+<li>Day 1 : Tiger Point and Bhushi Dam</li>
+<li>Day 2 : Karla Caves and departure</li>
+</ul>
+
+<h3>Price : ₹6,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+
+<div class="container">
+
+<h2>London City Tour</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQopi1M8ehB8cBYLxlKgeJnyDe5I9u0Uy2zeoHhJv0RcBzY9Xl_gfAOjMCxcu5SZXFaRFGG3HmwTYButkbU_IqF3CQ&s=19" width="400">
+
+<h3>6 Days 5 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival</li>
+<li>Day 2 : London Eye and Big Ben</li>
+<li>Day 3 : Buckingham Palace</li>
+<li>Day 4 : Thames River Cruise</li>
+<li>Day 5 : Shopping</li>
+<li>Day 6 : Departure</li>
+</ul>
+
+<h3>Price : ₹1,20,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+
+<div class="container">
+
+<h2>Paris Romantic Tour</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6f2w1d4l3p8r7s6m6y8g8k3s3q7r3f6v7jQ&s" width="400">
+
+<h3>5 Days 4 Nights</h3>
+
+<ul>
+<li>Day 1 : Arrival in Paris</li>
+<li>Day 2 : Eiffel Tower visit</li>
+<li>Day 3 : Louvre Museum</li>
+<li>Day 4 : Seine River Cruise</li>
+<li>Day 5 : Departure</li>
+</ul>
+
+<h3>Price : ₹1,10,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+<div class="container">
+
+<h2>Dubai Luxury Tour Package</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj6vPj8hV9oCq2P0kP6tZy8XWk3aV2c3jvVg&s" width="400">
+
+<h3>5 Days 4 Nights</h3>
+
+<ul>
+<li>Day 1: Arrival and hotel check-in</li>
+<li>Day 2: Dubai city tour</li>
+<li>Day 3: Desert Safari with BBQ dinner</li>
+<li>Day 4: Burj Khalifa and Dubai Mall</li>
+<li>Day 5: Departure</li>
+</ul>
+
+<h3>Price : ₹65,000</h3>
+
+<button onclick="book()">Book Now</button>
+
+</div>
+
+
+</body>
+</html>

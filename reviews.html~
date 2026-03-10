@@ -1,0 +1,62 @@
+<html>
+
+<head>
+
+<title>Reviews</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+<img src="logo.png" class="logo">
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="guides.html">Guides</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<h2>User Reviews</h2>
+
+<div class="review">
+<p>"Amazing travel experience!"</p>
+<h4>- Rahul Vaidya</h4>
+</div>
+
+<div class="review">
+<p>"Affordable packages and great service."</p>
+<h4>- Sneha Chavan </h4>
+</div>
+
+<div class="review">
+<p>"Our family trip to Goa was amazing. 
+The itinerary was well planned and the hotel arrangements were excellent. 
+The beaches and sightseeing tours were unforgettable"</p>
+<h4>- Neha Patil </h4>
+</div>
+
+<div class="review">
+<p>"Amazing travel experience!"</p>
+<h4>- Rahul Vaidya</h4>
+</div>
+</div>
+
+</body>
+
+</html>

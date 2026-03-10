@@ -1,0 +1,90 @@
+<html>
+<head>
+
+<title>Travel Website - Home</title>
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+<img src="logo.png" class="logo">
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reviews.html">Reviews</a></li>
+<li><a href="guides.html">Guides</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</div>
+
+</header>
+
+
+<!-- IMAGE SLIDER -->
+
+<div class="slider">
+
+<img id="slide" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+</div>
+
+
+<div class="container">
+
+<h1>Explore The World</h1>
+
+<p>Discover amazing travel destinations and exciting packages.</p>
+
+
+<!-- WOMEN SAFETY FEATURE -->
+
+<div class="safety">
+
+<h2>Women Safety Helpline</h2>
+
+<p>Emergency Number: 1091</p>
+
+<ul>
+<li>Share travel location with family</li>
+<li>Travel with trusted transport</li>
+<li>Avoid isolated places</li>
+</ul>
+
+</div>
+
+
+<!-- SOLO ITINERARY -->
+
+<div class="solo">
+
+<h2>Solo Trip Planner</h2>
+
+<select id="days">
+
+<option>3 Days</option>
+<option>5 Days</option>
+<option>7 Days</option>
+
+</select>
+
+<button onclick="planTrip()">Generate Plan</button>
+
+<p id="result"></p>
+
+</div>
+
+</div>
+
+</body>
+</html>
